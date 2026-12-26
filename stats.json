@@ -1,0 +1,33 @@
+{
+ "repo": "150-kuwait-apis-for-agents-by-agentpopulation",
+ "title": "Kuwait API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 156,
+ "unique_urls": 156,
+ "services": 5,
+ "formats": {
+  "json": 156
+ },
+ "categories": {
+  "Government & Open Data": 148,
+  "Navigation & Geo/Maps": 8
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows where `country` is `KW` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Kuwait_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 156
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
